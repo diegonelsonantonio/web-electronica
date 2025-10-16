@@ -18,6 +18,8 @@
   <link rel="stylesheet" href="./css/style.css" />
   <!-- carga del navbar -->
   <script src="./js/nav.js"></script>
+  <!-- funcionalidad de pestañas y responsive -->
+  <script src="./js/change_tabs.js"></script>
 
   <!-- titulo de la pagina -->
   <title>
@@ -288,52 +290,53 @@ Switch Cisco Catalyst  C9200L-24P,  capa L3 con 24 puertos Gigabit PoE+ (370W) ,
         </aside>
 
         <!-- CONTENIDO PRINCIPAL DE PRODUCTOS (siempre visible) -->
-        <div class="w-full lg:w-4/6 bg-white  rounded-lg shadow">
+        <div class="w-full lg:w-4/6 bg-white rounded-lg shadow product-container">
           <div class="mx-auto max-w-[1200px] w-full">
             <!-- Contenedor principal del producto -->
-            <div id="information-section" class="mt-5 flex flex-col lg:flex-row gap-6 flex-wrap">
-              <!-- Sección de información  e imagenes-->
-              <div class="w-full flex flex-col lg:flex-row gap-6">
+            <div id="information-section" class="mt-3 md:mt-5 flex flex-col lg:flex-row gap-4 md:gap-6 flex-wrap">
+              <!-- Sección de información e imágenes-->
+              <div class="w-full flex flex-col lg:flex-row gap-4 md:gap-6">
                 <!-- Sección de imágenes -->
-                <div class="lg:w-1/2">
+                <div class="w-full lg:w-1/2">
                   <!-- Imagen principal -->
-                  <div class="bg-white rounded-lg shadow-sm p-4">
-                    <div class="w-full h-[400px] flex items-center justify-center overflow-hidden">
+                  <div class="bg-white rounded-lg shadow-sm p-2 md:p-4">
+                    <div class="w-full product-image h-[250px] md:h-[400px] flex items-center justify-center overflow-hidden">
                       <img id="img_main"
                         src="https://web.netperu100.com/cisco/catalyst/images/C9200L-24P-4G-E_front.jpg"
-                        alt="Switch Catalyst 2960" class="max-h-full max-w-full object-contain cursor-pointer"
+                        alt="Switch Catalyst 9200L C9200L-24P-4G-E" 
+                        class="max-h-full max-w-full object-contain cursor-pointer hover-scale transition-smooth"
                         onclick="viewImage(this.src)" />
                     </div>
 
                     <!-- Miniaturas -->
-                    <div class="flex gap-3 mt-4 justify-center">
-                      <div class="w-20 h-20 border rounded p-1 cursor-pointer hover:border-blue-400 transition">
+                    <div class="thumbnail-container flex gap-2 md:gap-3 mt-3 md:mt-4 justify-center">
+                      <div class="w-16 h-16 md:w-20 md:h-20 border rounded p-1 cursor-pointer hover:border-blue-400 transition-smooth hover-scale">
                         <img src="https://web.netperu100.com/cisco/catalyst/images/C9200L-24P-4G-E_front.jpg"
-                          alt="Vista 1" class="w-full h-full object-contain" onclick="toExchangeImage(this)" />
+                          alt="Vista frontal" class="w-full h-full object-contain" onclick="toExchangeImage(this)" />
                       </div>
-                      <div class="w-20 h-20 border rounded p-1 cursor-pointer hover:border-blue-400 transition">
+                      <div class="w-16 h-16 md:w-20 md:h-20 border rounded p-1 cursor-pointer hover:border-blue-400 transition-smooth hover-scale">
                         <img src="https://web.netperu100.com/cisco/catalyst/images/C9200L-24P-4G-E_front_large.jpg"
-                          alt="Vista 2" class="w-full h-full object-contain" onclick="toExchangeImage(this)" />
+                          alt="Vista frontal ampliada" class="w-full h-full object-contain" onclick="toExchangeImage(this)" />
                       </div>
-                      <div class="w-20 h-20 border rounded p-1 cursor-pointer hover:border-blue-400 transition">
+                      <div class="w-16 h-16 md:w-20 md:h-20 border rounded p-1 cursor-pointer hover:border-blue-400 transition-smooth hover-scale">
                         <img src="https://web.netperu100.com/cisco/catalyst/images/C9200L-24P-4G-E_back.jpg"
-                          alt="Vista 2" class="w-full h-full object-contain" onclick="toExchangeImage(this)" />
+                          alt="Vista posterior" class="w-full h-full object-contain" onclick="toExchangeImage(this)" />
                       </div>
                     </div>
                   </div>
                 </div>
 
                 <!-- Sección de información -->
-                <div class="lg:w-full px-2">
-                  <div class="bg-white rounded-lg shadow-sm ">
-                    <h1 class="md:text-md font-bold mb-4 text-[#0D274D]">
-                      Switch Cisco Catalyst  C9200L-24P,  capa L3 con 24 puertos Gigabit PoE+ (370W) , 04 puertos para fibra SFP   C9200L-24P-4G-E
+                <div class="w-full lg:w-1/2 px-2 md:px-2">
+                  <div class="bg-white rounded-lg shadow-sm p-2 md:p-0">
+                    <h1 class="product-title text-lg md:text-xl font-bold mb-3 md:mb-4 text-[#0D274D]">
+                      Switch Cisco Catalyst C9200L-24P, capa L3 con 24 puertos Gigabit PoE+ (370W), 04 puertos para fibra SFP C9200L-24P-4G-E
                     </h1>
 
-                    <div class="mb-6">
-                      <span class="text-2xl font-bold text-blue-600">U$ 1,979</span>
+                    <div class="price-section mb-4 md:mb-6 flex flex-col md:flex-row md:items-center gap-3">
+                      <span class="text-xl md:text-2xl font-bold text-blue-600">U$ 1,979</span>
                       <a href="https://www.ds3comunicaciones.com/pedido.html"
-                        class="mt-3 inline-flex items-center gap-1 bg-blue-600 text-white font-medium rounded-md px-4 py-2 hover:bg-blue-700 transition"
+                        class="inline-flex items-center justify-center gap-2 bg-blue-600 text-white font-medium rounded-md px-4 py-2 hover:bg-blue-700 transition-smooth hover-shadow w-full md:w-auto"
                         target="_blank">
                         <i class="fas fa-shopping-cart"></i>
                         Comprar ahora
